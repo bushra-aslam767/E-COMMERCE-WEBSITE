@@ -1,0 +1,24 @@
+.subnav {
+  display:flex;
+  gap:28px;
+  padding:14px 36px;
+  border-bottom:1px solid #e9e9e9;
+  align-items:center;
+  color:#1f2937;
+  font-size:15px;
+}
+
+.subnav button {
+  background:none;
+  border:none;
+  cursor:pointer;
+  font-size:15px;
+}
+
+.left {
+  font-weight:700;
+}
+
+.spacer {
+  flex: 1;
+}
